@@ -20,4 +20,6 @@ public class ItemController {
     public ResponseEntity<List<ItemRx>> getItemsRoxia(){
         return ResponseEntity.ok(serviceItem.findAll());
     }
+
+    //para pruebas
 }
