@@ -9,10 +9,10 @@
         <relativePath/> <!-- lookup parent from repository -->
     </parent>
     <groupId>com.roxia</groupId>
-    <artifactId>roxia</artifactId>
-    <version>0.0.1-SNAPSHOT</version>
+    <artifactId>roxia_pricer</artifactId>
+    <version>0.0.1</version>
     <name>roxia</name>
-    <description>roxia</description>
+    <description>roxia items support</description>
     <url/>
     <licenses>
         <license/>
